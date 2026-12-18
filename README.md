@@ -2,7 +2,7 @@
 
 Repertorio de Skills de Google Cloud (Cloud Run, BigQuery, gcloud, GKE, Firebase) y Gemini API (google-genai, Live API, Omni Flash, CLI) para Cursor AI y Gemini.
 
-## Skills Incluidas (9)
+## Skills Incluidas (12)
 
 | Skill (`SKILL.md`) | Descripción y Disparador | Comando Upstream (`npx skills`) |
 | :--- | :--- | :--- |
@@ -15,6 +15,9 @@ Repertorio de Skills de Google Cloud (Cloud Run, BigQuery, gcloud, GKE, Firebase
 | `gcloud` | Provides safety-critical validation, guardrails, and data reduction rules for gcloud CLI operations across Google Cloud Platform (GCP). | `npx skills add google/skills --skill gcloud` |
 | `gke-basics` | Manages core Google Kubernetes Engine (GKE) cluster provisioning, kubectl credentials, Autopilot vs Standard selection, and workload deployment. | `npx skills add google/skills --skill gke-basics` |
 | `firebase-basics` | Provides foundational Firebase CLI setup, login (including --no-localhost), project creation/selection (firebase use), and app config file downloads. | `npx skills add google/skills --skill firebase-basics` |
+| `gws-script` | Manage Google Apps Script projects. | `npx skills add googleworkspace/cli --skill gws-script` |
+| `gws-drive` | Google Drive: Manage files, folders, and shared drives. | `npx skills add googleworkspace/cli --skill gws-drive` |
+| `gws-sheets` | Google Sheets: Read and write spreadsheets. | `npx skills add googleworkspace/cli --skill gws-sheets` |
 
 ## Cómo usar este repositorio en Cursor AI y Gemini CLI
 
